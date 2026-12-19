@@ -8,10 +8,9 @@ B.Tech Research Project — Department of Computer Science and Engineering, Hind
 
 | Member | Role |
 |---|---|
-| Vaishnavi | Research Lead & AI/ML Architect |
+| Vaishnavi | Research Lead -  AI/ML Architect & Deployment Lead  |
 | Logapriya | Software Engineering Lead |
-| Khushi | Edge AI & Deployment Lead |
-| Haridharani | Simulation & Dataset Lead |
+| Haridharani | Documentation|
 
 ## Project Status
 
